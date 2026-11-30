@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""Generate per-platform rule files from the block hosts sources.
+"""Generate per-platform rule files from the block rule sources.
 
 Reads ``rules.json`` at the repository root, downloads every URL in the
-``block`` map (each is assumed to be a hosts file), parses the domain names,
-and writes one converted file per (rule, platform) pair under ``rules/block/``.
+``block`` map, automatically detects the source format (a hosts file or a
+plain domain list with one bare domain per line), parses the domain names, and
+writes one converted file per (rule, platform) pair under ``rules/block/``.
 
 Output naming: ``rules/block/<rule-name>-<service>.<ext>``, where ``<rule-name>``
 is the key of the ``block`` entry and ``<service>`` is derived from the platform.
 
 Supported platforms (see ``PLATFORM_OUTPUT``):
   - ``sing-box`` -> ``<rule>-singbox.json``
-        ``{"version": 3, "rules": [{"domain": [...]}]}`` (sing-box rule-set source format)
+        ``{"version": 3, "rules": [{"domain": [...]}]}`` (sing-box rule-set
+        source format) and ``<rule>-singbox.srs`` (binary rule-set compiled
+        natively by :mod:`srs`; no external binary required).
   - ``hosts``    -> ``<rule>-hosts.txt``
         one ``0.0.0.0 <domain>`` line per domain
 
@@ -25,6 +28,8 @@ import re
 import sys
 import urllib.request
 from pathlib import Path
+
+import srs
 
 REPO_ROOT = Path(__file__).resolve().parent
 
@@ -63,8 +68,38 @@ def fetch(url: str) -> str:
         return resp.read().decode("utf-8-sig", errors="replace")
 
 
+def detect_format(text: str) -> str:
+    """Auto-detect whether ``text`` is a hosts file or a plain domain list.
+
+    ``hosts`` lines look like ``<ip> <domain> [<domain> ...]``; ``domain-list``
+    lines hold a single bare domain each. Comment and blank lines are ignored.
+    """
+    hosts_lines = 0
+    domain_lines = 0
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith(("#", "!")):
+            continue
+        if "#" in line:
+            line = line.split("#", 1)[0].strip()
+        tokens = line.split()
+        if not tokens:
+            continue
+        if IPV4_RE.match(tokens[0]) or ":" in tokens[0]:
+            hosts_lines += 1
+        else:
+            domain_lines += 1
+    if hosts_lines and hosts_lines >= domain_lines:
+        return "hosts"
+    return "domain-list"
+
+
 def parse_domains(text: str) -> list[str]:
-    """Extract a sorted, de-duplicated list of domains from hosts-file text."""
+    """Extract a sorted, de-duplicated list of domains.
+
+    Handles both hosts files (``0.0.0.0 example.com``) and plain domain lists
+    (``example.com``, one domain per line).
+    """
     domains = set()
     for raw in text.splitlines():
         line = raw.strip()
@@ -104,7 +139,10 @@ CONVERTERS = {
 
 
 def write_rule_files(
-    name: str, domains: list[str], platforms: list[str], out_dir: Path
+    name: str,
+    domains: list[str],
+    platforms: list[str],
+    out_dir: Path,
 ) -> None:
     """Write every platform conversion of ``domains`` under ``out_dir``."""
     for platform in platforms:
@@ -118,6 +156,11 @@ def write_rule_files(
         out_path = out_dir / f"{name}-{service}{ext}"
         out_path.write_text(payload, encoding="utf-8")
         print(f"[{name}] wrote {out_path.relative_to(REPO_ROOT)}")
+
+        if platform == "sing-box" and domains:
+            srs_path = out_path.with_suffix(".srs")
+            srs_path.write_bytes(srs.build_srs(domains))
+            print(f"[{name}] wrote {srs_path.relative_to(REPO_ROOT)}")
 
 
 def main() -> int:
@@ -140,8 +183,9 @@ def main() -> int:
             failures += 1
             continue
 
+        fmt = detect_format(content)
         domains = parse_domains(content)
-        print(f"[{name}] {len(domains)} domains")
+        print(f"[{name}] detected {fmt}: {len(domains)} domains")
         write_rule_files(name, domains, platforms, out_dir)
         all_domains.update(domains)
 
@@ -152,7 +196,9 @@ def main() -> int:
     else:
         print(f"[{ALL_IN_ONE}] no domains; skipping", file=sys.stderr)
 
-    return 1 if failures > 0 and failures == len(block) else 0
+    if failures > 0 and failures == len(block):
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
