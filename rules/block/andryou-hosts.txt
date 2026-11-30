@@ -15968,6 +15968,7 @@
 0.0.0.0 downloads.mytvandmovies.com
 0.0.0.0 downloadz.us
 0.0.0.0 downrivertoday.com
+0.0.0.0 doxbin.com
 0.0.0.0 dp-sync.dotomi.com
 0.0.0.0 dp.espritcam.com
 0.0.0.0 dp.g.doubleclick.net
