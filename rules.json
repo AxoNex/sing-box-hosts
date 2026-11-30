@@ -3,7 +3,9 @@
         "秋风广告规则": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/raw/refs/heads/main/Filters/AWAvenue-Ads-Rule-hosts.txt",
         "Adaway": "https://adaway.org/hosts.txt",
         "AdguardDNS": "https://github.com/r-a-y/mobile-hosts/raw/refs/heads/master/AdguardDNS.txt",
-        "andryou": "https://gitlab.com/andryou/block/raw/master/chibi",
+        "andryou": "https://gitlab.com/andryou/block/raw/master/chibi"
+    },
+    "rule": {
         "GFWList": "https://github.com/v2rayA/dist-v2ray-rules-dat/raw/refs/heads/master/gfw.txt"
     },
     "platforms": [

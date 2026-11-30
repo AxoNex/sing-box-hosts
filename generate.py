@@ -21,6 +21,11 @@ Only the platform types present in ``rules.json["platforms"]`` are generated.
 
 In addition to the per-rule files, a merged ``all_in_one`` rule is generated from
 the union of every ``block`` source (``rules/block/all_in_one-<service>.<ext>``).
+
+``rules.json`` may also contain a ``rule`` map.  It is processed by the same
+pipeline but written to ``rules/rule/``; entries there never produce hosts files
+(the ``hosts`` platform is ignored for that folder), and they get their own
+independent ``all_in_one``.
 """
 
 import json
@@ -163,40 +168,66 @@ def write_rule_files(
             print(f"[{name}] wrote {srs_path.relative_to(REPO_ROOT)}")
 
 
-def main() -> int:
-    rules_path = REPO_ROOT / "rules.json"
-    rules = json.loads(rules_path.read_text(encoding="utf-8"))
-    block = rules.get("block", {})
-    platforms = rules.get("platforms", [])
-
-    out_dir = REPO_ROOT / "rules" / "block"
+def process_section(
+    section: str,
+    sources: dict,
+    platforms: list[str],
+    out_dir: Path,
+) -> tuple[int, int]:
+    """Generate one rule folder. Returns ``(failures, source_count)``."""
     out_dir.mkdir(parents=True, exist_ok=True)
-
     failures = 0
     all_domains: set[str] = set()
-    for name, url in block.items():
-        print(f"[{name}] fetching {url}")
+    for name, url in sources.items():
+        print(f"[{section}/{name}] fetching {url}")
         try:
             content = fetch(url)
         except Exception as exc:  # noqa: BLE001 - keep going on a bad source
-            print(f"[{name}] FAILED: {exc}", file=sys.stderr)
+            print(f"[{section}/{name}] FAILED: {exc}", file=sys.stderr)
             failures += 1
             continue
 
         fmt = detect_format(content)
         domains = parse_domains(content)
-        print(f"[{name}] detected {fmt}: {len(domains)} domains")
+        print(f"[{section}/{name}] detected {fmt}: {len(domains)} domains")
         write_rule_files(name, domains, platforms, out_dir)
         all_domains.update(domains)
 
     if all_domains:
         merged = sorted(all_domains)
-        print(f"[{ALL_IN_ONE}] {len(merged)} domains (merged)")
+        print(f"[{section}/{ALL_IN_ONE}] {len(merged)} domains (merged)")
         write_rule_files(ALL_IN_ONE, merged, platforms, out_dir)
     else:
-        print(f"[{ALL_IN_ONE}] no domains; skipping", file=sys.stderr)
+        print(f"[{section}/{ALL_IN_ONE}] no domains; skipping", file=sys.stderr)
+    return failures, len(sources)
 
-    if failures > 0 and failures == len(block):
+
+def main() -> int:
+    rules_path = REPO_ROOT / "rules.json"
+    rules = json.loads(rules_path.read_text(encoding="utf-8"))
+    platforms = rules.get("platforms", [])
+
+    # ``block`` rules are converted to every configured platform.  ``rule``
+    # rules share the same pipeline but never emit hosts files, so the
+    # ``hosts`` platform is dropped for that folder.
+    rule_platforms = [p for p in platforms if p != "hosts"]
+
+    sections = [
+        ("block", rules.get("block", {}), platforms),  # -> rules/block
+        ("rule", rules.get("rule", {}), rule_platforms),  # -> rules/rule
+    ]
+
+    total_sources = 0
+    total_failures = 0
+    for section, sources, section_platforms in sections:
+        out_dir = REPO_ROOT / "rules" / section
+        failures, count = process_section(
+            section, sources, section_platforms, out_dir
+        )
+        total_sources += count
+        total_failures += failures
+
+    if total_sources and total_failures == total_sources:
         return 1
     return 0
 
