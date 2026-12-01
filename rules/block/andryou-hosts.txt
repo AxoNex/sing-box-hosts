@@ -1841,6 +1841,7 @@
 0.0.0.0 9.lift.openhorse.me
 0.0.0.0 911.x24hr.com
 0.0.0.0 911truth.org
+0.0.0.0 914trk.com
 0.0.0.0 922.hittail.com
 0.0.0.0 92723496.net.daraz.com
 0.0.0.0 93367.hittail.com
@@ -4175,6 +4176,7 @@
 0.0.0.0 ad-g.doubleclick.net
 0.0.0.0 ad-hoc-news.de.intellitxt.com
 0.0.0.0 ad-indicator.com
+0.0.0.0 ad-maven.com
 0.0.0.0 ad-mediation.tuanguwen.com
 0.0.0.0 ad-miner.com
 0.0.0.0 ad-pay.de
@@ -7210,6 +7212,7 @@
 0.0.0.0 analytics.codeskulptor.org
 0.0.0.0 analytics.corusent.com
 0.0.0.0 analytics.crowdkeep.com
+0.0.0.0 analytics.csasecurityapp.com
 0.0.0.0 analytics.cyrillus.be
 0.0.0.0 analytics.cyrillus.ch
 0.0.0.0 analytics.cyrillus.com
@@ -9086,6 +9089,7 @@
 0.0.0.0 awswww.net.daraz.com
 0.0.0.0 awuam.com
 0.0.0.0 awzbijw.com
+0.0.0.0 axcii.com
 0.0.0.0 axentis.arclogics.com
 0.0.0.0 aximsite.us.intellitxt.com
 0.0.0.0 axisbank.tt.omtrdc.net
@@ -9376,6 +9380,7 @@
 0.0.0.0 banners.amigos.com
 0.0.0.0 banners.asiafriendfinder.com
 0.0.0.0 banners.askmecca.com
+0.0.0.0 banners.babylon-x.com
 0.0.0.0 banners.betcris.com
 0.0.0.0 banners.bgmaps.com
 0.0.0.0 banners.bigchurch.com
@@ -9665,6 +9670,7 @@
 0.0.0.0 berlinprotocols.shop
 0.0.0.0 berndpulchmedotcomnautilus.net.daraz.com
 0.0.0.0 berp.com
+0.0.0.0 berrytots.com
 0.0.0.0 bertelwissenprod.122.2o7.net
 0.0.0.0 besocial.online
 0.0.0.0 bespoke.iln8.net
@@ -9981,7 +9987,6 @@
 0.0.0.0 bluejay.wearegray.com
 0.0.0.0 bluekai.com
 0.0.0.0 bluelithium.com
-0.0.0.0 bluenest.net
 0.0.0.0 blueprints.retireearly.ie
 0.0.0.0 blueprints.zerotaxproperty.ie
 0.0.0.0 bluestonenews.com
@@ -10853,6 +10858,7 @@
 0.0.0.0 canwestcom.112.2o7.net
 0.0.0.0 canwestglobal.112.2o7.net
 0.0.0.0 cap-news.com
+0.0.0.0 capablepotato.com
 0.0.0.0 capath.com
 0.0.0.0 capcityadvcom.112.2o7.net
 0.0.0.0 capcityadvcom.122.2o7.net
@@ -11786,7 +11792,6 @@
 0.0.0.0 click2.yllix.com
 0.0.0.0 click22.net.daraz.com
 0.0.0.0 click2freemoney.com
-0.0.0.0 click4.pro
 0.0.0.0 clickad.eo.pl
 0.0.0.0 clickadddilla.com
 0.0.0.0 clickadu.com
@@ -17735,6 +17740,7 @@
 0.0.0.0 fhm.uk.intellitxt.com
 0.0.0.0 fhmonline.us.intellitxt.com
 0.0.0.0 fhrpqp.futfanatics.com.br
+0.0.0.0 fhvfd.com
 0.0.0.0 fi.zettle.com
 0.0.0.0 fiawmk.empik.com
 0.0.0.0 fidelity.activate.ensighten.com
@@ -18145,7 +18151,6 @@
 0.0.0.0 french.learn.scientology.org
 0.0.0.0 french.rtc.org
 0.0.0.0 french.training.scientology.org
-0.0.0.0 frequentflesh.com
 0.0.0.0 fresh.news
 0.0.0.0 freshrelevance.com
 0.0.0.0 fresnoleader.com
@@ -21836,7 +21841,6 @@
 0.0.0.0 handelsblatt01.webtrekk.net
 0.0.0.0 handsomehose.com
 0.0.0.0 handyfireman.com
-0.0.0.0 handyincrease.com
 0.0.0.0 hanser.met.vgwort.de
 0.0.0.0 hansondirectory.com
 0.0.0.0 haoming.jpwww.iasmembership.org
@@ -25544,6 +25548,7 @@
 0.0.0.0 links.outster.com
 0.0.0.0 links.ph.discoveryplus.com
 0.0.0.0 links.playon.tv
+0.0.0.0 links.prosservice.fr
 0.0.0.0 links.riverview.org
 0.0.0.0 links.samsclub.com
 0.0.0.0 links.schnucks.com
@@ -28941,6 +28946,7 @@
 0.0.0.0 nationonenews.com
 0.0.0.0 nationwidebuildingso.tt.omtrdc.net
 0.0.0.0 native.sharethrough.com
+0.0.0.0 native123.com
 0.0.0.0 nativeroll.tv
 0.0.0.0 nats.xing.com
 0.0.0.0 nats4.fetishbucks.com
@@ -30329,6 +30335,7 @@
 0.0.0.0 oracleglobal.112.2o7.net
 0.0.0.0 oraldesignspecialists.comwww.scientologynews.org
 0.0.0.0 oralse.cx
+0.0.0.0 orange-dragonfly.staticdomains.app
 0.0.0.0 orange-partners.netwww.scientologynews.org
 0.0.0.0 orangutan.renovare.org
 0.0.0.0 orbis.actonservice.com
@@ -34552,6 +34559,7 @@
 0.0.0.0 secondchancecoaching.com
 0.0.0.0 seconnnews.com
 0.0.0.0 secre.jp
+0.0.0.0 secretnot.com
 0.0.0.0 secretspiders.com
 0.0.0.0 secserv.adtech.fr
 0.0.0.0 secserv.adtech.us
@@ -37781,6 +37789,7 @@
 0.0.0.0 sportscarillustrated.us.intellitxt.com
 0.0.0.0 sportswearfanatics.com
 0.0.0.0 sportswearforfans.com
+0.0.0.0 sportswidows.com
 0.0.0.0 sportupdates.info
 0.0.0.0 spotlessstamp.com
 0.0.0.0 spotscenered.info
@@ -39942,7 +39951,6 @@
 0.0.0.0 t.nc0.co
 0.0.0.0 t.neodatagroup.com
 0.0.0.0 t.nevadawolfpack.com
-0.0.0.0 t.news.browns-restaurants.co.uk
 0.0.0.0 t.nhra.com
 0.0.0.0 t.nordea.dk
 0.0.0.0 t.nordea.fi
@@ -40599,7 +40607,6 @@
 0.0.0.0 textad.xxxcupid.com
 0.0.0.0 textad.xxxmatch.com
 0.0.0.0 textads.adultadworld.com
-0.0.0.0 textads.biz
 0.0.0.0 textads.madisonavenue.com
 0.0.0.0 textlinks.com
 0.0.0.0 textsrv.com
@@ -40853,6 +40860,7 @@
 0.0.0.0 timepeople.122.2o7.net
 0.0.0.0 timepespanol.122.2o7.net
 0.0.0.0 timepopsci.122.2o7.net
+0.0.0.0 timeprince.com
 0.0.0.0 timerealsimple.112.2o7.net
 0.0.0.0 timespctenbest.122.2o7.net
 0.0.0.0 timeteenpeople.122.2o7.net
@@ -41181,6 +41189,7 @@
 0.0.0.0 topekasun.com
 0.0.0.0 topeuro.biz
 0.0.0.0 tophirek.hu
+0.0.0.0 topicspin.com
 0.0.0.0 toplessrobotcom.skimlinks.com
 0.0.0.0 toplist.cz
 0.0.0.0 toplist.eu
@@ -43113,6 +43122,7 @@
 0.0.0.0 ua.cabclothing.jp
 0.0.0.0 ua.supersonicads.com
 0.0.0.0 ua.united-athle.jp
+0.0.0.0 uads.cc
 0.0.0.0 uadx.com
 0.0.0.0 uafms.ocbc.com
 0.0.0.0 ual.unitedcargo.com
@@ -44536,7 +44546,6 @@
 0.0.0.0 wiki.tfes.org
 0.0.0.0 wikia-ads.wikia.com
 0.0.0.0 wikidevs.com
-0.0.0.0 wikiquotations.com
 0.0.0.0 wikispooks.com
 0.0.0.0 wildcard.humm.ie
 0.0.0.0 wildcat.fspy.io
@@ -48622,6 +48631,7 @@
 0.0.0.0 wz.allianz.fr
 0.0.0.0 wzyjup.patch.com
 0.0.0.0 x-picture.net
+0.0.0.0 x-traceur.com
 0.0.0.0 x.azjmp.com
 0.0.0.0 x.bidswitch.net
 0.0.0.0 x.clickcertain.com

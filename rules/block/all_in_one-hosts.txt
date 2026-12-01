@@ -4980,6 +4980,7 @@
 0.0.0.0 9112rj8wo.com
 0.0.0.0 9114cb3f68.com
 0.0.0.0 911truth.org
+0.0.0.0 914trk.com
 0.0.0.0 917d078238.com
 0.0.0.0 918000.xyz
 0.0.0.0 918aa887f7.com
@@ -18198,6 +18199,7 @@
 0.0.0.0 analytics.crowneplaza.com
 0.0.0.0 analytics.crownsync.uk
 0.0.0.0 analytics.crystalsky.dev
+0.0.0.0 analytics.csasecurityapp.com
 0.0.0.0 analytics.cycleworld.com
 0.0.0.0 analytics.cyrillus.be
 0.0.0.0 analytics.cyrillus.ch
@@ -27060,6 +27062,7 @@
 0.0.0.0 banners.asiafriendfinder.com
 0.0.0.0 banners.askmecca.com
 0.0.0.0 banners.atlantamagazine.com
+0.0.0.0 banners.babylon-x.com
 0.0.0.0 banners.betcris.com
 0.0.0.0 banners.bgmaps.com
 0.0.0.0 banners.bigchurch.com
@@ -38238,7 +38241,6 @@
 0.0.0.0 click2freemoney.com
 0.0.0.0 click2sell.eu
 0.0.0.0 click4.chinaliftoff.io
-0.0.0.0 click4.pro
 0.0.0.0 click4assistance.co.uk
 0.0.0.0 clicka1.co.il
 0.0.0.0 clickable.com
@@ -103659,6 +103661,7 @@
 0.0.0.0 links.ph.discoveryplus.com
 0.0.0.0 links.playon.tv
 0.0.0.0 links.prax.oregonstate.edu
+0.0.0.0 links.prosservice.fr
 0.0.0.0 links.riverview.org
 0.0.0.0 links.samsclub.com
 0.0.0.0 links.schnucks.com
@@ -127914,6 +127917,7 @@
 0.0.0.0 native.ai
 0.0.0.0 native.cli.bz
 0.0.0.0 native.sharethrough.com
+0.0.0.0 native123.com
 0.0.0.0 nativead.s3.amazonaws.com
 0.0.0.0 nativeadmatch.com
 0.0.0.0 nativeads.com
@@ -134621,6 +134625,7 @@
 0.0.0.0 oraldesignspecialists.comwww.scientologynews.org
 0.0.0.0 oralismyelloch.com
 0.0.0.0 oralse.cx
+0.0.0.0 orange-dragonfly.staticdomains.app
 0.0.0.0 orange-partners.netwww.scientologynews.org
 0.0.0.0 orange.agencijaspark.si
 0.0.0.0 orange.antonyco.com
@@ -196695,7 +196700,6 @@
 0.0.0.0 t.nevadawolfpack.com
 0.0.0.0 t.neverhome.com
 0.0.0.0 t.newbalance.ch
-0.0.0.0 t.news.browns-restaurants.co.uk
 0.0.0.0 t.news.ticketsnorth.ca
 0.0.0.0 t.newyorklife.com
 0.0.0.0 t.nexity-studea.com
@@ -200095,7 +200099,6 @@
 0.0.0.0 textad.xxxcupid.com
 0.0.0.0 textad.xxxmatch.com
 0.0.0.0 textads.adultadworld.com
-0.0.0.0 textads.biz
 0.0.0.0 textads.lv
 0.0.0.0 textads.madisonavenue.com
 0.0.0.0 textbookextremelycivic.com
