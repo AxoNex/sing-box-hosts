@@ -660,7 +660,6 @@
 0.0.0.0 p2pupgrade.gamedl.qq.com
 0.0.0.0 p3-be-pack-sign.pglstatp-toutiao.com
 0.0.0.0 p3-lm.adkwai.com
-0.0.0.0 p3-tt.byteimg.com
 0.0.0.0 p4-be-pack-sign.pglstatp-toutiao.com
 0.0.0.0 p5-be-pack-sign.pglstatp-toutiao.com
 0.0.0.0 p6-be-pack-sign.pglstatp-toutiao.com
