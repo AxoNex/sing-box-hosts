@@ -43480,7 +43480,6 @@
 0.0.0.0 viavh1video.112.2o7.net
 0.0.0.0 viay2m.112.2o7.net
 0.0.0.0 vibe.us.intellitxt.com
-0.0.0.0 vibrantmedia.com
 0.0.0.0 vibrantsundown.com
 0.0.0.0 vicky.tweaknology.org
 0.0.0.0 vicodin-store.shengen.ru
@@ -47396,7 +47395,6 @@
 0.0.0.0 www.veteransnewsnow.com
 0.0.0.0 www.veteranstoday.com
 0.0.0.0 www.vetmanevi.com
-0.0.0.0 www.vibrantmedia.com
 0.0.0.0 www.vick6duty.com
 0.0.0.0 www.victorlutte.cl
 0.0.0.0 www.victory1999.com
