@@ -1869,7 +1869,6 @@
 0.0.0.0 cdn.bannersnack.com
 0.0.0.0 cdn.bizible.com
 0.0.0.0 cdn.blisspointmedia.com
-0.0.0.0 cdn.bluebillywig.com
 0.0.0.0 cdn.blueconic.net
 0.0.0.0 cdn.bluecore.com
 0.0.0.0 cdn.boomtrain.com
@@ -6469,7 +6468,6 @@
 0.0.0.0 www.tapresearch.com
 0.0.0.0 www.tns-counter.ru
 0.0.0.0 www.ugdturner.com
-0.0.0.0 www.usefomo.com
 0.0.0.0 www.zergnet.com
 0.0.0.0 www9.smartadserver.com
 0.0.0.0 wzrkt.com
