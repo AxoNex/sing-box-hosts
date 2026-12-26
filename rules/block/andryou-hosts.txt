@@ -18819,7 +18819,6 @@
 0.0.0.0 getyour5kcredits0.blogspot.com
 0.0.0.0 getyourgiftnow2.blogspot.com
 0.0.0.0 getyourgiftnow3.blogspot.com
-0.0.0.0 gezinti.com
 0.0.0.0 gfgcwf.vidaxl.lv
 0.0.0.0 gfgywe.abril.com.br
 0.0.0.0 gflinks.industrybrains.com
@@ -24397,7 +24396,6 @@
 0.0.0.0 invite.carselonadaily.com
 0.0.0.0 invite.coinstats.app
 0.0.0.0 invite.easypark.net
-0.0.0.0 invite.gezinti.com
 0.0.0.0 invite.paltalk.net
 0.0.0.0 invite.ritual.co
 0.0.0.0 invite.sadapay.pk
@@ -30600,6 +30598,7 @@
 0.0.0.0 onlinewideo.pl
 0.0.0.0 only-valium.shengen.ru
 0.0.0.0 only.best-games.today
+0.0.0.0 onlyblooms.ca
 0.0.0.0 onlycart.net
 0.0.0.0 onlyfanstake.pro
 0.0.0.0 onmarshtompor.com
@@ -35506,6 +35505,7 @@
 0.0.0.0 semissourinews.com
 0.0.0.0 semontananews.com
 0.0.0.0 send.mad-infeed.jp
+0.0.0.0 sendblooms.ca
 0.0.0.0 sender.infowars.com
 0.0.0.0 sendhtml.net
 0.0.0.0 senebraskanews.com
@@ -40290,6 +40290,7 @@
 0.0.0.0 store.onlinekino.pl
 0.0.0.0 store.onlinevisa.com
 0.0.0.0 store.onlinewideo.pl
+0.0.0.0 store.onlyblooms.ca
 0.0.0.0 store.onlyfanstake.pro
 0.0.0.0 store.ontariofirecommission.ca
 0.0.0.0 store.openline.cyou
@@ -40423,6 +40424,7 @@
 0.0.0.0 store.secure-freedom-mobile.com
 0.0.0.0 store.securevault.top
 0.0.0.0 store.security-meta.pages.app.br
+0.0.0.0 store.sendblooms.ca
 0.0.0.0 store.seriale.co
 0.0.0.0 store.serialefilmy.pl
 0.0.0.0 store.shaughixefooz.net
@@ -48078,7 +48080,6 @@
 0.0.0.0 www.getspecialgifts.com
 0.0.0.0 www.getwavemax.com
 0.0.0.0 www.getxi.store
-0.0.0.0 www.gezinti.com
 0.0.0.0 www.ggchallengemode.world
 0.0.0.0 www.ghcpiartner.net.daraz.com
 0.0.0.0 www.ghpartner.api-docscsr48.net.daraz.com.net.daraz.com
@@ -49019,6 +49020,7 @@
 0.0.0.0 www.onlinekino.pl
 0.0.0.0 www.onlinevisa.com
 0.0.0.0 www.onlinewideo.pl
+0.0.0.0 www.onlyblooms.ca
 0.0.0.0 www.onlyfanstake.pro
 0.0.0.0 www.onrunningshop.com
 0.0.0.0 www.ontario-energy.com
@@ -49496,6 +49498,7 @@
 0.0.0.0 www.selamatpinjam.space
 0.0.0.0 www.sellfox.com
 0.0.0.0 www.sellrubber.com
+0.0.0.0 www.sendblooms.ca
 0.0.0.0 www.sensationalisttimes.com
 0.0.0.0 www.serengetidiscount.com
 0.0.0.0 www.seriale.co
