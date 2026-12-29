@@ -98,7 +98,6 @@
 0.0.0.0 ads.auctions.yahoo.com
 0.0.0.0 ads.cup.com.cn
 0.0.0.0 ads.finance.yahoo.com
-0.0.0.0 ads.google.cn
 0.0.0.0 ads.huan.tv
 0.0.0.0 ads.huantest.com
 0.0.0.0 ads.icloseli.cn
@@ -127,7 +126,6 @@
 0.0.0.0 adse.wsa.ximalaya.com
 0.0.0.0 adse.ximalaya.com
 0.0.0.0 adsebs.ximalaya.com
-0.0.0.0 adsense.google.cn
 0.0.0.0 adserver.unityads.unity3d.com
 0.0.0.0 adservice.google.com
 0.0.0.0 adservice.sigmob.cn
@@ -205,6 +203,7 @@
 0.0.0.0 analysis.yozocloud.cn
 0.0.0.0 analytics-api.samsunghealthcn.com
 0.0.0.0 analytics.adjust.cn
+0.0.0.0 analytics.map.qq.com
 0.0.0.0 analytics.oceanengine.com
 0.0.0.0 analytics.pinterest.com
 0.0.0.0 analytics.pointdrive.linkedin.com
@@ -212,6 +211,7 @@
 0.0.0.0 analytics.rayjump.com
 0.0.0.0 analytics.s3.amazonaws.com
 0.0.0.0 analytics.tiktok.com
+0.0.0.0 analytics.us.tiktok.com
 0.0.0.0 analytics.woozooo.com
 0.0.0.0 analyticsengine.s3.amazonaws.com
 0.0.0.0 analyze.lemurbrowser.com
@@ -274,6 +274,7 @@
 0.0.0.0 bdapi-in-ads.realmemobile.com
 0.0.0.0 bdapi.ads.oppomobile.com
 0.0.0.0 bdcdncnc.inter.71edge.com
+0.0.0.0 bdlog.tanx.com
 0.0.0.0 beacon-api.aliyuncs.com
 0.0.0.0 beacon.qq.com
 0.0.0.0 beaconcdn.qq.com
@@ -283,13 +284,14 @@
 0.0.0.0 bgg.baidu.com
 0.0.0.0 bianxian.com
 0.0.0.0 bid.shanghailingye.cn
-0.0.0.0 biz.weibo.com
 0.0.0.0 bj-td-menta-01-callback.advlion.com
 0.0.0.0 bj.ad.track.66mobi.com
 0.0.0.0 books-analytics-events.apple.com
 0.0.0.0 boost-cmp.hismarttv.com
 0.0.0.0 bootpreload.uve.weibo.com
+0.0.0.0 bootrealtime.uve.weibo.com
 0.0.0.0 brandadsstatic.vivo.com.cn
+0.0.0.0 brandvideo.biz.weibo.com
 0.0.0.0 browser.events.data.msn.cn
 0.0.0.0 browser.events.data.msn.com
 0.0.0.0 browsercfg-drcn.cloud.dbankcloud.cn
@@ -321,6 +323,7 @@
 0.0.0.0 cdn.ynuf.aliapp.org
 0.0.0.0 cfg.imtt.qq.com
 0.0.0.0 chat1.jd.com
+0.0.0.0 cheka.biz.weibo.com
 0.0.0.0 chiq-cloud.com
 0.0.0.0 ck.ads.oppomobile.com
 0.0.0.0 click.chinaliftoff.io
@@ -395,6 +398,7 @@
 0.0.0.0 events.reddit.com
 0.0.0.0 events.redditmedia.com
 0.0.0.0 eventv1.leidong.rayenergytech.com
+0.0.0.0 ex.m.jd.com
 0.0.0.0 fancyapi.com
 0.0.0.0 fclog.baidu.com
 0.0.0.0 feed-image.baidu.com
@@ -412,7 +416,6 @@
 0.0.0.0 g2.ganjing.world
 0.0.0.0 game.loveota.com
 0.0.0.0 gdfp.gifshow.com
-0.0.0.0 gemini.yahoo.com
 0.0.0.0 geo.yahoo.com
 0.0.0.0 getui.cn
 0.0.0.0 ggx.cmvideo.cn
@@ -474,6 +477,7 @@
 0.0.0.0 ifacelog.iqiyi.com
 0.0.0.0 ifs.tanx.com
 0.0.0.0 ii.gdt.qq.com
+0.0.0.0 im-x.jd.com
 0.0.0.0 image-ad.sm.cn
 0.0.0.0 image.hpplay.cn
 0.0.0.0 images.outbrainimg.com
@@ -503,6 +507,7 @@
 0.0.0.0 jpush.html5.qq.com
 0.0.0.0 jpush.io
 0.0.0.0 jswebcollects.kugou.com
+0.0.0.0 kadmimage.biz.weibo.com
 0.0.0.0 kde.qq.com
 0.0.0.0 kepler.jd.com
 0.0.0.0 kl.67it.com
@@ -689,6 +694,8 @@
 0.0.0.0 pms.mb.qq.com
 0.0.0.0 policy.video.ptqy.gitv.tv
 0.0.0.0 pos.baidu.com
+0.0.0.0 preload-click.uve.weibo.com
+0.0.0.0 preload-impression.uve.weibo.com
 0.0.0.0 prod-mediate-events.applovin.com
 0.0.0.0 prom-sdkv2.jysper.net
 0.0.0.0 promotion-partner.kuaishou.com
@@ -751,9 +758,12 @@
 0.0.0.0 sdk.markmedia.com.cn
 0.0.0.0 sdk.mobads.adwangmai.com
 0.0.0.0 sdk.zhangyuyidong.cn
+0.0.0.0 sdkaction.biz.weibo.com
 0.0.0.0 sdkapi.cloooud.com
 0.0.0.0 sdkapp.uve.weibo.com
 0.0.0.0 sdkauth.hpplay.cn
+0.0.0.0 sdkclick.biz.weibo.com
+0.0.0.0 sdkclick.uve.weibo.com
 0.0.0.0 sdkconf.avlyun.com
 0.0.0.0 sdkconfig.ad.intl.xiaomi.com
 0.0.0.0 sdkconfig.ad.xiaomi.com
@@ -761,6 +771,7 @@
 0.0.0.0 sdkconfig.video.qq.com
 0.0.0.0 sdkg.fancyapi.com
 0.0.0.0 sdklog.zhangyuyidong.cn
+0.0.0.0 sdkmonitor.biz.weibo.com
 0.0.0.0 sdkoptedge.chinanetcenter.com
 0.0.0.0 sdkreport.e.qq.com
 0.0.0.0 sdktmp.hubcloud.com.cn
@@ -771,6 +782,7 @@
 0.0.0.0 search5-search.ixigua.com
 0.0.0.0 securemetrics.apple.com
 0.0.0.0 securepubads.g.doubleclick.net
+0.0.0.0 seeds-sina.xycdn.com
 0.0.0.0 sensors-log.dongqiudi.com
 0.0.0.0 sentry.music.163.com
 0.0.0.0 service.changhong.upgrade2.huan.tv
@@ -778,6 +790,7 @@
 0.0.0.0 sf16-static.i18n-pglstatp.com
 0.0.0.0 sf3-fe-tos.pglstatp-toutiao.com
 0.0.0.0 sf6-fe-tos.pglstatp-toutiao.com
+0.0.0.0 sh.jd.com
 0.0.0.0 shihuo-new.log.shihuocdn.cn
 0.0.0.0 shihuo.log.shihuocdn.cn
 0.0.0.0 shouji.sogou.com
@@ -806,6 +819,7 @@
 0.0.0.0 stg-data.ads.heytapmobi.com
 0.0.0.0 stun.hitv.com
 0.0.0.0 success.ctobsnssdk.com
+0.0.0.0 sugar.zhihu.com
 0.0.0.0 supply.inmobicdn.net
 0.0.0.0 sv-video.play.aiseet.atianqi.com
 0.0.0.0 syh-imp.cdnjtzy.com
@@ -859,6 +873,7 @@
 0.0.0.0 tnc3-bjlgy.toutiaoapi.com
 0.0.0.0 tobapplog.ctobsnssdk.com
 0.0.0.0 toblog.ctobsnssdk.com
+0.0.0.0 toblog.volceapplog.com
 0.0.0.0 tpa-hcdn.iqiyi.com
 0.0.0.0 tpc.googlesyndication-cn.com
 0.0.0.0 tpc.googlesyndication.com
@@ -938,6 +953,7 @@
 0.0.0.0 vlion.cn
 0.0.0.0 vlive.qqvideo.tc.qq.com
 0.0.0.0 volc.bj.ad.track.66mobi.com
+0.0.0.0 vs.biz.weibo.com
 0.0.0.0 vungle.com
 0.0.0.0 w.l.qq.com
 0.0.0.0 w1.askwai.com
@@ -945,6 +961,8 @@
 0.0.0.0 w1.kskwai.com
 0.0.0.0 watson.microsoft.com
 0.0.0.0 watson.telemetry.microsoft.com
+0.0.0.0 wbapp.mobile.sina.cn
+0.0.0.0 wbapp.uve.weibo.com
 0.0.0.0 wcp.taobao.com
 0.0.0.0 weather-analytics-events.apple.com
 0.0.0.0 weather-community-drcn.weather.dbankcloud.cn
