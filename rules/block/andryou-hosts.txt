@@ -1228,6 +1228,7 @@
 0.0.0.0 0sbm.consobaby.co.uk
 0.0.0.0 0sntp7dnrr.com
 0.0.0.0 0stats.com
+0.0.0.0 1-1ads.com
 0.0.0.0 1-astrologie-api1.net.daraz.com
 0.0.0.0 1-astrologie5.net.daraz.com
 0.0.0.0 1-koreastrologie.net.daraz.com
@@ -1936,6 +1937,7 @@
 0.0.0.0 a.foxsportswest.com
 0.0.0.0 a.foxsportswisconsin.com
 0.0.0.0 a.fxnetworks.com
+0.0.0.0 a.gdfsnt.com
 0.0.0.0 a.getaawp.com
 0.0.0.0 a.getemoji.me
 0.0.0.0 a.global.msads.net
@@ -5712,7 +5714,6 @@
 0.0.0.0 ads.zamunda.se
 0.0.0.0 ads.zedo.com
 0.0.0.0 ads.zeusclicks.com
-0.0.0.0 ads.zorvec.name
 0.0.0.0 ads01.com
 0.0.0.0 ads01.focalink.com
 0.0.0.0 ads02.focalink.com
@@ -6132,6 +6133,7 @@
 0.0.0.0 adserving.autotrader.com
 0.0.0.0 adserving.fyi-marketing.com
 0.0.0.0 adserving.unibet.com
+0.0.0.0 adservingfactory.com
 0.0.0.0 adservingfront.com
 0.0.0.0 adservone.com
 0.0.0.0 adseu.novem.pl
@@ -6780,6 +6782,7 @@
 0.0.0.0 agriturismoilcascinone.com
 0.0.0.0 agroeconom.kz
 0.0.0.0 agt.net
+0.0.0.0 agt.p.360.cn
 0.0.0.0 agwebshots.112.2o7.net
 0.0.0.0 agyahooag.112.2o7.net
 0.0.0.0 ah-ha.com
@@ -7223,6 +7226,7 @@
 0.0.0.0 analytics.evo.co.uk
 0.0.0.0 analytics.ewz.ch
 0.0.0.0 analytics.ext.go-tellm.com
+0.0.0.0 analytics.falais.com
 0.0.0.0 analytics.ferguson.com
 0.0.0.0 analytics.firstbankcard.com
 0.0.0.0 analytics.firstnational.com
@@ -9262,7 +9266,6 @@
 0.0.0.0 babycenter.tt.omtrdc.net
 0.0.0.0 babycentercom.112.2o7.net
 0.0.0.0 baccarat.abzorbagames.com
-0.0.0.0 backbeatmedia.com
 0.0.0.0 backend-r-ht-0.net.daraz.com.0-gkm-portal.net.daraz.com
 0.0.0.0 backend.asm.enginekalendar.b2bmktg.com
 0.0.0.0 backend.store.eset.co.il
@@ -9676,7 +9679,6 @@
 0.0.0.0 berliner-zeitung.met.vgwort.de
 0.0.0.0 berlinprotocols.shop
 0.0.0.0 berndpulchmedotcomnautilus.net.daraz.com
-0.0.0.0 berp.com
 0.0.0.0 berrytots.com
 0.0.0.0 bertasxt.com
 0.0.0.0 bertelwissenprod.122.2o7.net
@@ -10020,6 +10022,7 @@
 0.0.0.0 bluejay.wearegray.com
 0.0.0.0 bluekai.com
 0.0.0.0 bluelithium.com
+0.0.0.0 bluenest.net
 0.0.0.0 blueprints.retireearly.ie
 0.0.0.0 blueprints.zerotaxproperty.ie
 0.0.0.0 bluestonenews.com
@@ -11855,6 +11858,7 @@
 0.0.0.0 clickcdn.shareaholic.com
 0.0.0.0 clickcease.com
 0.0.0.0 clickdensity.com
+0.0.0.0 clickedyclick.com
 0.0.0.0 clickfuse.com
 0.0.0.0 clickhereforcellphones.com
 0.0.0.0 clickit.go2net.com
@@ -15807,7 +15811,6 @@
 0.0.0.0 discord.qanonanonymous.com
 0.0.0.0 discountclick.com
 0.0.0.0 discounttireofameric.tt.omtrdc.net
-0.0.0.0 discover-tech.io
 0.0.0.0 discover.academyart.edu
 0.0.0.0 discover.aesc.org
 0.0.0.0 discover.ap.org
@@ -17453,6 +17456,7 @@
 0.0.0.0 eventmusk-x.com
 0.0.0.0 eventos.bravesoft.co.jp
 0.0.0.0 events-eu.freshsuccess.com
+0.0.0.0 events-temp.artlist.io
 0.0.0.0 events-us.freshsuccess.com
 0.0.0.0 events.baesystems.com
 0.0.0.0 events.boomtrain.com
@@ -17742,6 +17746,7 @@
 0.0.0.0 fastclick.com.edgesuite.net
 0.0.0.0 fastcounter.com
 0.0.0.0 fastcounter.linkexchange.net
+0.0.0.0 fastertrain.com
 0.0.0.0 fasting.news
 0.0.0.0 fastlane.rubiconproject.com
 0.0.0.0 fastly-insights.com
@@ -21834,6 +21839,7 @@
 0.0.0.0 grafana.tt.omtrdc.net
 0.0.0.0 grafix.xxxcounter.com
 0.0.0.0 graizoah.com
+0.0.0.0 grammarbaby.com
 0.0.0.0 grandcanyontimes.com
 0.0.0.0 grandebergere.com.net.daraz.com
 0.0.0.0 grandfatherguitar.com
@@ -24386,7 +24392,6 @@
 0.0.0.0 iowacitytoday.com
 0.0.0.0 ip-geo.appspot.com
 0.0.0.0 ip.naturalnews.com
-0.0.0.0 ip.ro
 0.0.0.0 ip4.gtt.net.iberostar.com
 0.0.0.0 ipacc1.adtech.fr
 0.0.0.0 ipacc1.adtech.us
@@ -25541,6 +25546,7 @@
 0.0.0.0 lifewaychristianreso.tt.omtrdc.net
 0.0.0.0 ligatus.de
 0.0.0.0 ligerking.com
+0.0.0.0 lighteatery.com
 0.0.0.0 lightminer.co
 0.0.0.0 lightspeedcash.com
 0.0.0.0 lightstep.medium.systems
@@ -28673,6 +28679,7 @@
 0.0.0.0 montpalatin.handicap.fr
 0.0.0.0 moody.actonsoftware.com
 0.0.0.0 mookie1.com
+0.0.0.0 moonwager.com
 0.0.0.0 moose.octo.app
 0.0.0.0 mopo.met.vgwort.de
 0.0.0.0 mopub.com
@@ -29525,6 +29532,7 @@
 0.0.0.0 newpipe.app
 0.0.0.0 newpipe.cc
 0.0.0.0 newrivervalleytimes.com
+0.0.0.0 news-bobeho.com
 0.0.0.0 news-finances.com
 0.0.0.0 news-info.gcgfinancial.com
 0.0.0.0 news.altasciences.com
@@ -30737,6 +30745,7 @@
 0.0.0.0 other.xxxcounter.com
 0.0.0.0 otherprofit.com
 0.0.0.0 otheve.beacon.qq.com
+0.0.0.0 otidapi.com
 0.0.0.0 otletdivak.hu
 0.0.0.0 otpercpiheno.blogspot.com
 0.0.0.0 otpercpiheno.hu
@@ -34122,7 +34131,9 @@
 0.0.0.0 s.niagarathisweek.com
 0.0.0.0 s.northumberlandnews.com
 0.0.0.0 s.ntv.io
+0.0.0.0 s.ocado.com
 0.0.0.0 s.onlineornot.com
+0.0.0.0 s.onlinharshmadia.com
 0.0.0.0 s.optnx.com
 0.0.0.0 s.orangeville.com
 0.0.0.0 s.ourwindsor.ca
@@ -35618,6 +35629,7 @@
 0.0.0.0 serw.myroitracking.com
 0.0.0.0 serwisy.gremimedia.pl
 0.0.0.0 sesdnews.com
+0.0.0.0 session-replay.browser-intake-datadoghq.com
 0.0.0.0 session.bugsnag.kindle.amazon.dev
 0.0.0.0 sessioncam.com
 0.0.0.0 sessions.bugsnag.com
@@ -35956,6 +35968,7 @@
 0.0.0.0 showmestatetimes.com
 0.0.0.0 showplax.com
 0.0.0.0 shqmetrics.sony.com
+0.0.0.0 shredform.com
 0.0.0.0 shrek.6.cn
 0.0.0.0 shreveportreporter.com
 0.0.0.0 shrillspoon.com
@@ -36001,6 +36014,7 @@
 0.0.0.0 siliconlabs.tt.omtrdc.net
 0.0.0.0 silimbompom.com
 0.0.0.0 silkworm.westwoodmbc.org
+0.0.0.0 sillyconfusion.com
 0.0.0.0 sillyscrew.com
 0.0.0.0 silnews.com
 0.0.0.0 silvermob.com
@@ -38716,6 +38730,7 @@
 0.0.0.0 sstats.www.o2.cz
 0.0.0.0 sstats2.gq.com
 0.0.0.0 sstatstest.adobe.com
+0.0.0.0 sstrk.printemps.com
 0.0.0.0 ssum-sec.casalemedia.com
 0.0.0.0 ssum.casalemedia.com
 0.0.0.0 ssw.live.com
@@ -41248,6 +41263,7 @@
 0.0.0.0 sync.upravel.com
 0.0.0.0 syncaccess.net
 0.0.0.0 synchrobox.adswizz.com
+0.0.0.0 synctrack.io
 0.0.0.0 syndicated.mondominishows.com
 0.0.0.0 syndication.exdynsrv.com
 0.0.0.0 syndication.exoclick.com
@@ -42674,6 +42690,7 @@
 0.0.0.0 topsites.blogflux.com
 0.0.0.0 topsites.com.br
 0.0.0.0 topsocialite.us.intellitxt.com
+0.0.0.0 topsolutions.ttrk.io
 0.0.0.0 topspeed.us.intellitxt.com
 0.0.0.0 topstats.com
 0.0.0.0 toptechreviews.us.intellitxt.com
@@ -43806,6 +43823,7 @@
 0.0.0.0 tracker.beezup.com
 0.0.0.0 tracker.bt.uol.com.br
 0.0.0.0 tracker.cdnbye.com
+0.0.0.0 tracker.clawodoo.com
 0.0.0.0 tracker.clicktrade.com
 0.0.0.0 tracker.colatv88xb.cc
 0.0.0.0 tracker.consumerpackage.net
@@ -43819,6 +43837,7 @@
 0.0.0.0 tracker.leadenhancer.com
 0.0.0.0 tracker.marinsm.com
 0.0.0.0 tracker.mattel.com
+0.0.0.0 tracker.metricool.com
 0.0.0.0 tracker.mmdlv.it
 0.0.0.0 tracker.nbcuas.com
 0.0.0.0 tracker.netklix.com
@@ -43899,6 +43918,7 @@
 0.0.0.0 tracking.dubaishop.ro
 0.0.0.0 tracking.edb.gov.sg
 0.0.0.0 tracking.eduscho.at
+0.0.0.0 tracking.effinity.fr
 0.0.0.0 tracking.eloq.soa.org
 0.0.0.0 tracking.eloqua.modernize.com
 0.0.0.0 tracking.engagedigitalmedia.com
@@ -44280,6 +44300,7 @@
 0.0.0.0 trk.consumptionusdaily.com
 0.0.0.0 trk.contentmarketinginstitute.com
 0.0.0.0 trk.countrycrock.com
+0.0.0.0 trk.cultura.com
 0.0.0.0 trk.dailyeasydeals.com
 0.0.0.0 trk.darkreading.com
 0.0.0.0 trk.datacenterknowledge.com
@@ -44296,6 +44317,7 @@
 0.0.0.0 trk.fintechfutures.com
 0.0.0.0 trk.flora.com
 0.0.0.0 trk.futureelectronics.com
+0.0.0.0 trk.gamebassadors.network
 0.0.0.0 trk.gamedeveloper.com
 0.0.0.0 trk.gardnerdenver.com
 0.0.0.0 trk.gdconf.com
@@ -44371,6 +44393,7 @@
 0.0.0.0 trk.tidaltv.com
 0.0.0.0 trk.tricontinent.com
 0.0.0.0 trk.urgentcomm.com
+0.0.0.0 trk.verify-session.com
 0.0.0.0 trk.violifefoods.com
 0.0.0.0 trk.wealthmanagement.com
 0.0.0.0 trk.welchvacuum.com
@@ -44384,6 +44407,7 @@
 0.0.0.0 trkoptimizer.com
 0.0.0.0 trkpnt.ongage.net
 0.0.0.0 trkpzz.dcinside.com
+0.0.0.0 trkr.aso1.net
 0.0.0.0 trkucibqy.com
 0.0.0.0 trkweb.clinch.co
 0.0.0.0 trnzu.info
@@ -44504,6 +44528,7 @@
 0.0.0.0 tvguide.112.2o7.net
 0.0.0.0 tvn.adocean.pl
 0.0.0.0 tvn.hit.gemius.pl
+0.0.0.0 tvscipixel.com
 0.0.0.0 tvseriesfinale.us.intellitxt.com
 0.0.0.0 tvshowslist.com
 0.0.0.0 tvshowsnow.tvmax.hop.clickbank.net
@@ -44745,6 +44770,7 @@
 0.0.0.0 uni-swap.space
 0.0.0.0 unidentifiedanalytics.web.app
 0.0.0.0 unifully.com
+0.0.0.0 unifybots.com
 0.0.0.0 unilever.tt.omtrdc.net
 0.0.0.0 unileverapac.tt.omtrdc.net
 0.0.0.0 unileverlatam.tt.omtrdc.net
@@ -45538,6 +45564,7 @@
 0.0.0.0 vte.nexteramedia.com
 0.0.0.0 vtf2f.banque-casino.fr
 0.0.0.0 vtracy.de
+0.0.0.0 vtrk.dv.tech
 0.0.0.0 vts.visma.com
 0.0.0.0 vu.adschoom.com
 0.0.0.0 vu.veoxa.com
@@ -46231,6 +46258,7 @@
 0.0.0.0 wiki.tfes.org
 0.0.0.0 wikia-ads.wikia.com
 0.0.0.0 wikidevs.com
+0.0.0.0 wikiquotations.com
 0.0.0.0 wikispooks.com
 0.0.0.0 wildcard.humm.ie
 0.0.0.0 wildcat.fspy.io
