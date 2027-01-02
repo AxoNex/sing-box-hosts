@@ -1696,7 +1696,6 @@
 0.0.0.0 59-106-20-39.r-bl100.sakura.ne.jp
 0.0.0.0 590.conviron.com
 0.0.0.0 599.stats.misstrends.com
-0.0.0.0 59cb81261a926ddc6abcc287cd8e3d6fbc119f77.cws.conviva.com
 0.0.0.0 5bde1.v.fwmrm.net
 0.0.0.0 5bf0fdacd2.apps.iocnt.de
 0.0.0.0 5d406.v.fwmrm.net
@@ -3760,7 +3759,6 @@
 0.0.0.0 abc.pulsebet.com
 0.0.0.0 abcam.tt.omtrdc.net
 0.0.0.0 abcd.coderays.com
-0.0.0.0 abcdserver.com
 0.0.0.0 abclegal.actonservice.com
 0.0.0.0 abcnews.com.co
 0.0.0.0 abcnews.tt.omtrdc.net
@@ -7791,7 +7789,6 @@
 0.0.0.0 api.linkgist.com
 0.0.0.0 api.linkz.net
 0.0.0.0 api.mixpanel.com
-0.0.0.0 api.monedata.io
 0.0.0.0 api.nrelate.com
 0.0.0.0 api.optinmonster.com
 0.0.0.0 api.optnmnstr.com
@@ -9643,8 +9640,6 @@
 0.0.0.0 bellcanada.tt.omtrdc.net
 0.0.0.0 bellglobemediapublishing.122.2o7.net
 0.0.0.0 bellglovemediapublishing.122.2o7.net
-0.0.0.0 bellmedia.hb.omtrdc.net
-0.0.0.0 bellmedia.sc.omtrdc.net
 0.0.0.0 bellserviceeng.112.2o7.net
 0.0.0.0 bellsouth.net.daraz.com
 0.0.0.0 belointeractive.122.2o7.net
@@ -11101,7 +11096,6 @@
 0.0.0.0 ccc01.opinionlab.com
 0.0.0.0 ccf.prod.fedex.com
 0.0.0.0 ccleaner.fr
-0.0.0.0 ccleaner.tools.avcdn.net
 0.0.0.0 cclink.carfax.com
 0.0.0.0 ccmd.coveredca.com
 0.0.0.0 ccpmo.com
@@ -12883,7 +12877,6 @@
 0.0.0.0 contractor-app.buildforce.com
 0.0.0.0 control.adap.tv
 0.0.0.0 control.r-dw-7.net.daraz.com.00d24000000isrqea4.net.daraz.com
-0.0.0.0 control.teragence.net
 0.0.0.0 controller.foreseeresults.com
 0.0.0.0 converge-digital.com
 0.0.0.0 conversantmedia.com
@@ -17943,7 +17936,6 @@
 0.0.0.0 fipsta.urbanara.co.uk
 0.0.0.0 fireads.online
 0.0.0.0 fireads.org
-0.0.0.0 firebase-settings.crashlytics.com
 0.0.0.0 firebaselogging.googleapis.com
 0.0.0.0 firefox-updater.com
 0.0.0.0 firesuppression.johnsoncontrols.com
@@ -28580,7 +28572,6 @@
 0.0.0.0 mobclix.com
 0.0.0.0 mobfactory.info
 0.0.0.0 mobfox.com
-0.0.0.0 mobile-collector.newrelic.com
 0.0.0.0 mobile-content-f.autozone.com
 0.0.0.0 mobile-event.cvent.me
 0.0.0.0 mobile-tmx.ssisurveys.com
@@ -34887,8 +34878,6 @@
 0.0.0.0 sdcs.felissimo.co.jp
 0.0.0.0 sdegwynml.bmaci.me
 0.0.0.0 sdk.51.la
-0.0.0.0 sdk.iad-01.braze.com
-0.0.0.0 sdk.ninjatech.io
 0.0.0.0 sdk.streamrail.com
 0.0.0.0 sdkapi.netmera.com
 0.0.0.0 sdlmaf.bestsecret.at
@@ -37778,7 +37767,6 @@
 0.0.0.0 sniper.iasmembership.org
 0.0.0.0 sniper.nvic.org
 0.0.0.0 sniper.thepeoplesvoice.org
-0.0.0.0 snippetdata.api.swiftkey.com
 0.0.0.0 snmplb-top100.b2bmktg.com
 0.0.0.0 sno1.snowrental.com
 0.0.0.0 snoobi.com
@@ -41992,7 +41980,6 @@
 0.0.0.0 telegraphcouk.skimlinks.com
 0.0.0.0 telegraphmediagroupl.tt.omtrdc.net
 0.0.0.0 telemarktalk.com
-0.0.0.0 telemetry.api.swiftkey.com
 0.0.0.0 telemetry.chrobinson.com
 0.0.0.0 telemetry.dropbox.com
 0.0.0.0 telemetry.goodlifefitness.com
@@ -44674,7 +44661,6 @@
 0.0.0.0 udm.ri7.scorecardresearch.com
 0.0.0.0 udm.ri8.scorecardresearch.com
 0.0.0.0 udm.ri9.scorecardresearch.com
-0.0.0.0 udm.scorecardresearch.com
 0.0.0.0 udmserve.net
 0.0.0.0 udncoeln.com
 0.0.0.0 udr9.livera.nl
@@ -45051,7 +45037,6 @@
 0.0.0.0 usdeeds.acemlna.com
 0.0.0.0 usdefensewatch.com
 0.0.0.0 usdm.122.2o7.net
-0.0.0.0 use-application-dns.net
 0.0.0.0 use-tor.adsrvr.org
 0.0.0.0 use.blockdaemon.com
 0.0.0.0 use.convertglobal.com
